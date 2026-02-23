@@ -1,0 +1,16 @@
+[build]
+  base = "web-preview/"
+  command = "echo 'Static site ready'"
+  publish = "."
+
+[[redirects]]
+  from = "/admin/*"
+  to = "https://s-raithara-bandu-admin.netlify.app/:splat"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"

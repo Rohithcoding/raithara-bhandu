@@ -1,0 +1,68 @@
+{
+  "firestore": {
+    "rules": [
+      {
+        "match": "/users/{userId}",
+        "allow": {
+          "read": "request.auth != null && request.auth.uid == userId",
+          "write": "request.auth != null && request.auth.uid == userId"
+        }
+      },
+      {
+        "match": "/users",
+        "allow": {
+          "read": "request.auth != null",
+          "create": "request.auth != null"
+        }
+      },
+      {
+        "match": "/listings/{listingId}",
+        "allow": {
+          "read": "request.auth != null",
+          "create": "request.auth != null",
+          "update": "request.auth != null && resource.data.userId == request.auth.uid",
+          "delete": "request.auth != null && resource.data.userId == request.auth.uid"
+        }
+      },
+      {
+        "match": "/listings",
+        "allow": {
+          "read": "request.auth != null"
+        }
+      },
+      {
+        "match": "/services/{serviceId}",
+        "allow": {
+          "read": "request.auth != null",
+          "create": "request.auth != null",
+          "update": "request.auth != null && resource.data.providerId == request.auth.uid",
+          "delete": "request.auth != null && resource.data.providerId == request.auth.uid"
+        }
+      },
+      {
+        "match": "/services",
+        "allow": {
+          "read": "request.auth != null"
+        }
+      }
+    ]
+  },
+  "storage": {
+    "rules": [
+      {
+        "match": "/users/{userId}/{allPaths=**}",
+        "allow": {
+          "read": "request.auth != null && request.auth.uid == userId",
+          "write": "request.auth != null && request.auth.uid == userId"
+        }
+      },
+      {
+        "match": "/listings/{listingId}/{allPaths=**}",
+        "allow": {
+          "read": "request.auth != null",
+          "write": "request.auth != null && resource.data.userId == request.auth.uid"
+        }
+      }
+    ]
+  }
+}

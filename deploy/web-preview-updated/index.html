@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Raithara Bandu - Web Preview</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-top: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #e0e0e0;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2E7D32;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+        
+        .kannada-subtitle {
+            font-size: 1.1rem;
+            color: #2E7D32;
+            font-weight: 600;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .feature-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: #2E7D32;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 15px;
+            font-size: 24px;
+            color: white;
+        }
+        
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .feature-description {
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .stat-card {
+            background: linear-gradient(135deg, #4CAF50, #2E7D32);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .app-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            padding: 0.8rem 1.5rem;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: linear-gradient(135deg, #2E7D32, #4CAF50);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #e0e0e0;
+            margin-top: 30px;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 10px;
+                margin-top: 10px;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .app-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🌾🌾🇮🇳 S Raithara Bandu</div>
+            <div class="subtitle">Agriculture Support App for Karnataka Farmers</div>
+            <div class="kannada-subtitle">ಎಸ್ ರೈತರ ಬಂಧು</div>
+        </div>
+        
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">📱</div>
+                <div class="feature-title">Mobile App</div>
+                <div class="feature-description">
+                    Complete React Native application with offline support, multilingual interface (Kannada & English), and real-time features for farmers and service providers.
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🛒</div>
+                <div class="feature-title">Marketplace</div>
+                <div class="feature-description">
+                    Buy and sell crops, livestock, tools, and equipment. Category-based browsing with location-based search and secure transactions.
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">👨‍🌾️</div>
+                <div class="feature-title">Service Directory</div>
+                <div class="feature-description">
+                    Find nearby veterinarians, mechanics, agriculture experts with GPS integration, ratings, and direct contact options.
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🧮</div>
+                <div class="feature-title">Farming Tools</div>
+                <div class="feature-description">
+                    Expense tracking, profit calculators, weather information, and crop planning tools designed specifically for Indian farming conditions.
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌐</div>
+                <div class="feature-title">Admin Dashboard</div>
+                <div class="feature-description">
+                    Web-based management panel for user approval, content moderation, analytics, and marketplace administration.
+                </div>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🔐</div>
+                <div class="feature-title">Secure Authentication</div>
+                <div class="feature-description">
+                    Firebase-based authentication with email/phone OTP, role-based access control, and secure data handling.
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Core Features</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2</div>
+                <div class="stat-label">Languages</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Offline Ready</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">🇮🇳</div>
+                <div class="stat-label">Kannada First</div>
+            </div>
+        </div>
+        
+        <div class="app-buttons">
+            <a href="#" class="btn btn-primary" data-component-name="&lt;a /&gt;" onclick="handleDownload(event)">
+                <span class="logo-text">🌾🌾🇮🇳</span>
+                <span>Download Mobile App</span>
+            </a>
+            <a href="https://s-raithara-bandu-admin.netlify.app" class="btn btn-secondary" target="_blank">
+                <span>🎛️</span>
+                Admin Dashboard
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2026 S Raithara Bandu. Built with ❤️ for Karnataka's farming community.</p>
+            <p>Empowering farmers with technology and tradition.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Handle download button click
+        function handleDownload(event) {
+            event.preventDefault();
+            
+            // Redirect to actual download page
+            window.location.href = 'downloads/index.html';
+        }
+        
+        function showDownloadModal(options) {
+            // Create modal HTML
+            const modalHTML = `
+                <div id="downloadModal" style="
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0,0,0,0.8);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    z-index: 1000;
+                ">
+                    <div style="
+                        background: white;
+                        padding: 2rem;
+                        border-radius: 12px;
+                        max-width: 500px;
+                        width: 90%;
+                        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+                    ">
+                        <h3 style="margin: 0 0 1rem 0; color: #2E7D32;">Download S Raithara Bandu</h3>
+                        <p style="margin: 0 0 1rem 0; color: #666;">Choose your platform:</p>
+                        
+                        <div style="display: flex; flex-direction: column; gap: 1rem;">
+                            <div style="
+                                border: 1px solid #e0e0e0;
+                                padding: 1rem;
+                                border-radius: 8px;
+                                cursor: pointer;
+                                transition: all 0.3s ease;
+                            " onmouseover="this.style.background='#f5f5f5'" onmouseout="this.style.background='white'">
+                                <h4 style="margin: 0 0 0.5rem 0; color: #2E7D32;">📱 Android</h4>
+                                <p style="margin: 0; color: #666; font-size: 0.9rem;">${options.android.instructions}</p>
+                                <button onclick="window.location.href='${options.android.url}'" style="
+                                    background: #2E7D32;
+                                    color: white;
+                                    border: none;
+                                    padding: 0.5rem 1rem;
+                                    border-radius: 6px;
+                                    cursor: pointer;
+                                    margin-top: 0.5rem;
+                                ">Download APK</button>
+                            </div>
+                            
+                            <div style="
+                                border: 1px solid #e0e0e0;
+                                padding: 1rem;
+                                border-radius: 8px;
+                                cursor: pointer;
+                                transition: all 0.3s ease;
+                            " onmouseover="this.style.background='#f5f5f5'" onmouseout="this.style.background='white'">
+                                <h4 style="margin: 0 0 0.5rem 0; color: #2E7D32;">🍎 iOS</h4>
+                                <p style="margin: 0; color: #666; font-size: 0.9rem;">${options.ios.instructions}</p>
+                                <button onclick="window.location.href='${options.ios.url}'" style="
+                                    background: #2E7D32;
+                                    color: white;
+                                    border: none;
+                                    padding: 0.5rem 1rem;
+                                    border-radius: 6px;
+                                    cursor: pointer;
+                                    margin-top: 0.5rem;
+                                ">Download IPA</button>
+                            </div>
+                            
+                            <div style="
+                                border: 1px solid #e0e0e0;
+                                padding: 1rem;
+                                border-radius: 8px;
+                                cursor: pointer;
+                                transition: all 0.3s ease;
+                            " onmouseover="this.style.background='#f5f5f5'" onmouseout="this.style.background='white'">
+                                <h4 style="margin: 0 0 0.5rem 0; color: #2E7D32;">🌐 Web App</h4>
+                                <p style="margin: 0; color: #666; font-size: 0.9rem;">${options.web.instructions}</p>
+                                <button onclick="window.location.href='${options.web.url}'" style="
+                                    background: #2E7D32;
+                                    color: white;
+                                    border: none;
+                                    padding: 0.5rem 1rem;
+                                    border-radius: 6px;
+                                    cursor: pointer;
+                                    margin-top: 0.5rem;
+                                ">Open Web App</button>
+                            </div>
+                        </div>
+                        
+                        <button onclick="closeModal()" style="
+                            background: #f44336;
+                            color: white;
+                            border: none;
+                            padding: 0.5rem 1rem;
+                            border-radius: 6px;
+                            cursor: pointer;
+                            margin-top: 1rem;
+                            width: 100%;
+                        ">Close</button>
+                    </div>
+                </div>
+            `;
+            
+            // Add modal to page
+            document.body.insertAdjacentHTML('beforeend', modalHTML);
+        }
+        
+        function closeModal() {
+            const modal = document.getElementById('downloadModal');
+            if (modal) {
+                modal.remove();
+            }
+        }
+    </script>
+</body>
+</html>

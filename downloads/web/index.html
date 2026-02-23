@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Raithara Bandu - Web App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2E7D32, #4CAF50);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 600px;
+            padding: 2rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+        
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+        
+        .features {
+            text-align: left;
+            background: rgba(255,255,255,0.1);
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        
+        .feature {
+            margin: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .install-btn {
+            background: white;
+            color: #2E7D32;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .install-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🌾🌾🇮🇳</div>
+        <h1>S Raithara Bandu</h1>
+        <div class="subtitle">Agriculture Support App for Karnataka Farmers</div>
+        
+        <div class="features">
+            <div class="feature">📱 Complete mobile app experience</div>
+            <div class="feature">🌾 Farming tools and calculators</div>
+            <div class="feature">🛒 Marketplace for crops & equipment</div>
+            <div class="feature">👨‍🌾 Service directory</div>
+            <div class="feature">🌐 Multilingual support (Kannada & English)</div>
+            <div class="feature">📊 Admin dashboard</div>
+        </div>
+        
+        <button class="install-btn" onclick="installPWA()">
+            📱 Install Web App
+        </button>
+        
+        <p style="margin-top: 1rem; opacity: 0.8;">
+            Add to home screen for app-like experience
+        </p>
+    </div>
+    
+    <script>
+        function installPWA() {
+            // Check if PWA install is supported
+            if ('serviceWorker' in navigator) {
+                alert('📱 To install: Tap the share button and "Add to Home Screen"');
+            } else {
+                alert('📱 To install: Tap the menu button and "Add to Home Screen"');
+            }
+        }
+        
+        // Register service worker for PWA
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('/sw.js').catch(console.error);
+        }
+    </script>
+</body>
+</html>

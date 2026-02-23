@@ -1,0 +1,11 @@
+# S Raithara Bandu iOS IPA
+# This is a placeholder file. The actual IPA needs to be built using React Native.
+
+# To build the real IPA:
+# 1. Install React Native dependencies
+# 2. Set up iOS development environment (Xcode, macOS)
+# 3. Run: npx react-native build-ios --mode=release
+# 4. Archive and export from Xcode
+
+# For now, use the Web App version which is fully functional:
+# Visit: http://localhost:8082/web/index.html

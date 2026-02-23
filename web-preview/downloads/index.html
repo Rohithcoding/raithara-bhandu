@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S Raithara Bandu - Download App</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #2E7D32, #4CAF50);
+            color: white;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.3rem;
+            opacity: 0.9;
+        }
+        
+        .downloads {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .download-card {
+            background: rgba(255,255,255,0.1);
+            border-radius: 15px;
+            padding: 2rem;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+        }
+        
+        .download-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255,255,255,0.15);
+        }
+        
+        .platform-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+        
+        .platform-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .platform-desc {
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+        
+        .download-btn {
+            background: white;
+            color: #2E7D32;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        
+        .instructions {
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        
+        .instructions h3 {
+            margin-bottom: 1rem;
+        }
+        
+        .instructions ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .instructions li {
+            margin: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .instructions li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #4CAF50;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🌾🌾🇮🇳</div>
+            <h1>S Raithara Bandu</h1>
+            <div class="subtitle">Download the complete agriculture support app</div>
+        </div>
+        
+        <div class="downloads">
+            <div class="download-card">
+                <div class="platform-icon">📱</div>
+                <div class="platform-title">Android</div>
+                <div class="platform-desc">Download APK for Android devices</div>
+                <a href="android/S-Raithara-Bandu-v1.0.0.apk" class="download-btn" download>
+                    Download APK
+                </a>
+            </div>
+            
+            <div class="download-card">
+                <div class="platform-icon">🍎</div>
+                <div class="platform-title">iOS</div>
+                <div class="platform-desc">Download IPA for iOS devices</div>
+                <a href="ios/S-Raithara-Bandu-v1.0.0.ipa" class="download-btn" download>
+                    Download IPA
+                </a>
+            </div>
+            
+            <div class="download-card">
+                <div class="platform-icon">🛠️</div>
+                <div class="platform-title">Source Code</div>
+                <div class="platform-desc">Download complete source code</div>
+                <a href="source-code.zip" class="download-btn" download>
+                    Download Source
+                </a>
+            </div>
+            
+            <div class="download-card">
+                <div class="platform-icon">🌐</div>
+                <div class="platform-title">Web App</div>
+                <div class="platform-desc">Open web version in browser</div>
+                <a href="web/index.html" class="download-btn">
+                    Open Web App
+                </a>
+            </div>
+        </div>
+        
+        <div class="instructions">
+            <h3>📋 Installation Instructions</h3>
+            <ul>
+                <li>Android: Download APK and tap to install (enable "Unknown Sources" in settings)</li>
+                <li>iOS: Follow build instructions or use TestFlight</li>
+                <li>Web: Open in browser and "Add to Home Screen" for app experience</li>
+                <li>All platforms require internet connection for full functionality</li>
+                <li>Kannada language support included</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
